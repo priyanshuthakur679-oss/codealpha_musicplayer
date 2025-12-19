@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <img src="musicbackground.jpg" alt=""> -->
+    <div class="music-player">
+        <div class="background-animation"></div>
+        <div class="musical-notes"></div>
+        <div class="BOOM-MUSIC">BOOM MUSIC</div>
+        <div class="song-info">
+            <img id="album-art" src="https://via.placeholder.com/200" alt="Album Art">
+            <h2 id="song-title">Song Title</h2>
+            <p id="artist">Artist</p>
+        </div>
+        <div class="controls">
+            <button id="prev-btn">⏮️</button>
+            <button id="play-pause-btn">▶️</button>
+            <button id="next-btn">⏭️</button>
+            <button id="shuffle-btn">🔀</button>
+            <button id="repeat-btn">🔁</button>
+           
+        </div>
+        <div class="progress-container">
+            <span id="current-time">0:00</span>
+            <input type="range" id="progress-bar" value="0" max="100">
+            <span id="duration">0:00</span>
+        </div>
+        <div class="volume-container">
+            <span>🔊</span>
+            <input
+               type="range"
+               id="volumeBarSide"
+               min="0"
+               max="100"
+               value="100"
+            />
+            
+        </div>
+        <ul id="playlist">
+            <!-- Playlist items will be added here -->
+        </ul>
+    </div>
+    <audio id="audio"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
